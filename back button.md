@@ -1,1 +1,1 @@
-[Link](https://github.com/tmmsty3000/cse29-cool/blob/main/index.md)
+[Link](https://tmmsty3000.github.io/cse29-cool/)
